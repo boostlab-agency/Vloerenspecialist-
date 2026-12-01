@@ -218,7 +218,7 @@ Get-ChildItem (Join-Path $PSScriptRoot "content\*.json") | ForEach-Object {
   elseif ($d.file -match "behang|renostuc" -or $inheritFrom -eq "behang.json") { $poolName = "behang" }
   elseif ($d.file -match "raamdecoratie|gordijn|jaloezie" -or $inheritFrom -eq "raamdecoratie.json") { $poolName = "raam" }
   $used = @{}
-  foreach ($s in @($d.heroImg, $d.feature.img, $d.cta.img)) { if ($s) { $used[(Key $s)] = 1 } }
+  foreach ($s in @($d.heroImg, $d.feature.img, $d.cta.img, $d.introImg, $d.introSmallImg, $d.benefitsImg) + @($d.mosaic)) { if ($s) { $used[(Key $s)] = 1 } }
   $cands = @()
   if ($d.gallery) { $cands += $d.gallery }
   if ($d.types) { $d.types.items | Where-Object { $_.img } | ForEach-Object { $used[(Key $_.img)] = 1 } }
@@ -240,8 +240,10 @@ Get-ChildItem (Join-Path $PSScriptRoot "content\*.json") | ForEach-Object {
   $crumb += "<span aria-current=""page"">$($d.name)</span>"
 
   # ---- 2 - Intro: twee foto's links, korte tekst rechts, rest achter "Lees meer" ----
-  $introBig = NextImg
-  $introSmall = NextImg
+  # Vaste foto's per blok (introImg, introSmallImg, benefitsImg, mosaic[]) gaan voor de automatische wachtrij.
+  $introBig = if ($d.introImg) { $d.introImg } else { NextImg }
+  $introSmall = if ($d.introSmallImg) { $d.introSmallImg } else { NextImg }
+  $introAlt = if ($d.introAlt) { $d.introAlt } else { $alt }
   $aboutFirst = $d.about.paras | Select-Object -First 1
   $aboutRest = @($d.about.paras | Select-Object -Skip 1)
   $aboutMore = ""
@@ -323,7 +325,8 @@ $types
   # ---- 5 - Voordelen: foto links, korte lijst met vinkjes rechts ----
   $benefitsSection = ""
   if ($d.benefits) {
-    $bImg = NextImg
+    $bImg = if ($d.benefitsImg) { $d.benefitsImg } else { NextImg }
+    $bAlt = if ($d.benefitsAlt) { $d.benefitsAlt } else { $alt }
     $benefits = ($d.benefits.items | ForEach-Object {
       "          <li class=""pr-benefit""><span class=""pr-benefit-ico"">$CHECK</span><div><h3>$($_.title)</h3><p>$($_.text)</p></div></li>"
     }) -join "`n"
@@ -333,7 +336,7 @@ $types
   <section class="pr-section pr-split-sec" data-review-id="voordelen" data-review-label="Voordelen">
     <div class="wrap pr-split">
       <div class="pr-split-media">
-        <img $(ImgAttrs $bImg 1400 $SZ.split) alt="$alt" loading="lazy">
+        <img $(ImgAttrs $bImg 1400 $SZ.split) alt="$bAlt" loading="lazy">
         <p class="pr-split-note">Liever zelf voelen en vergelijken? <a href="/showroom.html">Kom langs in de showroom</a></p>
       </div>
       <div class="pr-split-copy">
@@ -349,7 +352,7 @@ $benefits
   }
 
   # ---- 6 - Inspiratie: fotomozaiek ----
-  $m = @(NextImg; NextImg; NextImg; NextImg)
+  $m = @(0..3 | ForEach-Object { if ($d.mosaic -and $d.mosaic[$_]) { $d.mosaic[$_] } else { NextImg } })
   $mosaic = @"
 
   <!-- 6 - Inspiratie: fotomozaiek -->
@@ -496,7 +499,7 @@ $info
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>$($d.title) &mdash; De Vloerenspecialist Tilburg</title>
+<title>$($d.title) &mdash; Vloerenspecialist Tilburg</title>
 <meta name="description" content="$($d.metaDesc)">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23e20e18'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' fill='%23fffdf9' text-anchor='middle'%3EV%3C/text%3E%3C/svg%3E">
 
@@ -558,7 +561,7 @@ $info
     </div>
     <div class="wrap pr-hero-head">
       <p class="pr-hero-lead">$($d.lead)</p>
-      <ul class="pr-hero-usps" aria-label="Waarom De Vloerenspecialist">
+      <ul class="pr-hero-usps" aria-label="Waarom Vloerenspecialist Tilburg">
         <li>$CHECK Showroom van 1.800 m&sup2;</li>
         <li>$CHECK Eigen team plaatst alles</li>
         <li>$CHECK 4,6 uit 5 op Google</li>
@@ -570,7 +573,7 @@ $info
   <section class="pr-section pr-intro" data-review-id="over" data-review-label="Over $($d.name)">
     <div class="wrap pr-intro-grid">
       <div class="pr-intro-media">
-        <img class="pr-intro-big" $(ImgAttrs $introBig 1400 $SZ.introBig) alt="$alt" loading="lazy">
+        <img class="pr-intro-big" $(ImgAttrs $introBig 1400 $SZ.introBig) alt="$introAlt" loading="lazy">
         <img class="pr-intro-small" $(ImgAttrs $introSmall 900 $SZ.introSmall) alt="" loading="lazy">
       </div>
       <div class="pr-intro-copy">

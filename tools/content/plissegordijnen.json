@@ -12,6 +12,9 @@
   "lead": "Van boven en van onderen te bedienen en passend in lastige raamvormen. Isoleert bovendien uitstekend.",
   "heroImg": "https://images.unsplash.com/photo-1682421938316-4b186e25174c",
   "heroAlt": "Schaduw van een plant op een linnen gordijn",
+  "introImg": "/assets/img/real/plisse-zitbank-raam-1800.jpg",
+  "introAlt": "Plissés op maat boven een zitbank in de vensterbank",
+  "mosaic": ["/assets/img/real/plisse-keuken-battente-1800.jpg", "/assets/img/real/plisse-splendid-woonkamer-1800.jpg"],
   "about": {
     "eyebrow": "Over plisségordijnen",
     "h2": "Stijl, functionaliteit en veelzijdigheid",

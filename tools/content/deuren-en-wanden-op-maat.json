@@ -3,13 +3,16 @@
   "group": "maatwerk",
   "name": "Deuren en wanden op maat",
   "title": "Deuren en wanden op maat",
-  "metaDesc": "Metalen deuren en wanden met glas, op maat gemaakt in zwart, wit of brons. Stijlvol, industrieel en met optimale lichtinval. Bekijk de mogelijkheden in onze showroom in Tilburg.",
+  "metaDesc": "Metalen deuren en wanden met glas, op maat gemaakt in iedere RAL-kleur. Stijlvol, industrieel en met optimale lichtinval. Bekijk de mogelijkheden in onze showroom in Tilburg.",
   "eyebrow": "Interieur op maat",
   "h1": "Deuren en wanden op maat",
   "vertical": "Deuren en wanden",
-  "lead": "Metalen deuren en wanden met glas geven uw interieur een stijlvolle, industriële uitstraling en laten het licht vrij door de ruimte stromen. Op maat gemaakt in zwart, wit of brons.",
+  "lead": "Metalen deuren en wanden met glas geven uw interieur een stijlvolle, industriële uitstraling en laten het licht vrij door de ruimte stromen. Op maat gemaakt in iedere gewenste RAL-kleur.",
   "heroImg": "/assets/img/real/raffito-schuifdeur-woonkamer-1800.jpg",
   "heroAlt": "Stalen schuifdeuren met glas tussen woonkamer en keuken",
+  "introImg": "/assets/img/real/stalen-schuifwand-werkkamer-1800.jpg",
+  "introAlt": "Stalen schuifwand met glas tussen slaapkamer en werkkamer",
+  "introSmallImg": "/assets/img/real/stalen-deur-woonkamer-1800.jpg",
   "gallery": [
     "/assets/img/real/bruynzeel-taatsdeur-zwart-1800.jpg",
     "/assets/img/real/raffito-dubbele-deur-zijlicht-1800.jpg",
@@ -25,7 +28,7 @@
     "h2": "Industrieel, licht en elegant",
     "paras": [
       "Metalen deuren of wanden geven uw interieur een stijlvolle, industriële uitstraling en zorgen voor optimale lichtinval. Ze voegen een vleugje elegantie toe aan elk interieur, of het nu modern of klassiek is.",
-      "Deze deuren worden door ons tot op de millimeter op maat gemaakt, zodat ze perfect passen in uw ruimte. U kunt kiezen uit drie stijlvolle kleuren: zwart, wit of brons.",
+      "Deze deuren worden door ons tot op de millimeter op maat gemaakt, zodat ze perfect passen in uw ruimte. Wij leveren ze in iedere RAL-kleur: van klassiek zwart, wit of brons tot een kleur die precies past bij uw interieur.",
       "Bezoek onze showroom voor persoonlijk advies, ontdek de mogelijkheden in het echt en krijg de perfecte inspiratie voor uw ruimte."
     ]
   },
@@ -40,7 +43,7 @@
     "h2": "Waarom deuren en wanden op maat",
     "items": [
       { "title": "Optimale lichtinval", "text": "Glas en een slank metalen frame laten het licht vrij door de ruimte stromen." },
-      { "title": "Zwart, wit of brons", "text": "Drie stijlvolle kleuren die passen bij modern en klassiek." },
+      { "title": "Iedere RAL-kleur", "text": "Van zwart, wit of brons tot elke RAL-kleur die bij uw interieur past." },
       { "title": "Tot op de millimeter", "text": "Op maat gemaakt, zodat alles perfect past in uw ruimte." },
       { "title": "Eigen montage", "text": "Onze vakmensen leveren en plaatsen alles strak en waterpas." },
       { "title": "20 jaar garantie", "text": "Maatwerk dat jarenlang meegaat, met garantie op onze producten." },

@@ -91,3 +91,5 @@
   .sr-expect li { flex: 0 0 78%; scroll-snap-align: start; }
   .sr-visit .sr-map { outline-offset: 8px; }
 }
+
+.sr-expect p a { color: inherit; text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 3px; }

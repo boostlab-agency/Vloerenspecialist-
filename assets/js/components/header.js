@@ -196,7 +196,7 @@
     return (
       '<header class="site-header" data-review-id="header" data-review-label="Header">' +
         '<div class="wrap header-bar">' +
-          '<a class="brand" href="/index.html"><img class="brand-logo" src="/assets/img/logo-dark.svg" alt="De Vloerenspecialist Tilburg" width="260" height="38"></a>' +
+          '<a class="brand" href="/index.html"><img class="brand-logo" src="/assets/img/logo-dark.svg" alt="Vloerenspecialist Tilburg" width="260" height="38"></a>' +
           '<nav class="main-nav" aria-label="Hoofdmenu"><ul>' + renderDesktopNav() + "</ul></nav>" +
           '<div class="header-actions">' +
             '<a class="header-icon" href="mailto:info@vloerenspecialist-tilburg.nl" aria-label="Mail ons">' + ICONS.mail + '</a>' +
@@ -211,7 +211,7 @@
         '<div class="overlay-backdrop" id="overlay-backdrop"></div>' +
         '<div class="overlay-shell">' +
           '<div class="overlay-top">' +
-            '<a class="brand" href="/index.html"><img class="brand-logo" src="/assets/img/logo-dark.svg" alt="De Vloerenspecialist Tilburg" width="260" height="38"></a>' +
+            '<a class="brand" href="/index.html"><img class="brand-logo" src="/assets/img/logo-dark.svg" alt="Vloerenspecialist Tilburg" width="260" height="38"></a>' +
             '<button class="overlay-close" id="overlay-close" aria-label="Sluit menu">' + ICONS.close + "</button>" +
           "</div>" +
           renderMobileNav() +

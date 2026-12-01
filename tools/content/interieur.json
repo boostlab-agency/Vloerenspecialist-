@@ -10,6 +10,8 @@
   "lead": "Een kast, deur of meubel dat precies past: tot in de hoek, onder de schuine wand en rond de lage balk. Wij ontwerpen, maken en plaatsen interieur op maat dat aansluit bij uw woning en uw stijl, met 20 jaar garantie op onze producten.",
   "heroImg": "/assets/img/real/raffito-kast-walnoot-1800.jpg",
   "heroAlt": "Walnoten kast op maat naast een open keuken",
+  "benefitsImg": "/assets/img/real/inloopkast-schuine-wand-1800.jpg",
+  "benefitsAlt": "Inloopkast op maat onder een schuine wand in de slaapkamer",
   "about": {
     "eyebrow": "Over interieur op maat",
     "h2": "Maatwerk dat precies past bij uw woning",
@@ -24,8 +26,8 @@
     "h2": "Kasten, deuren en meubels",
     "text": "Drie soorten maatwerk, allemaal ontworpen voor uw ruimte en geplaatst door ons eigen team.",
     "items": [
-      { "id": "kasten", "href": "/interieur/kasten-op-maat.html", "title": "Kasten op maat", "text": "Van inloopkast tot garderobewand: kasten die verschillende stijlen en materialen combineren tot een eigentijds geheel. Elke nis, schuine wand of lage balk wordt precies opgemeten en benut.", "img": "/assets/img/real/kasten-garderobe-900.jpg", "alt": "Inloopkast op maat met eigen verlichting", "tags": ["Inloopkasten", "Garderobes", "Schuine wanden"] },
-      { "id": "deuren-wanden", "href": "/interieur/deuren-en-wanden-op-maat.html", "title": "Deuren en wanden op maat", "text": "Metalen deuren en wanden met glas geven uw interieur een stijlvolle, industriële uitstraling en laten het licht vrij door de ruimte stromen. Op maat gemaakt in zwart, wit of brons.", "img": "https://images.unsplash.com/photo-1721742151032-e0c159fe5097", "alt": "Zwarte stalen deur met glas naar de woonkamer", "tags": ["Stalen deuren", "Glazen wanden"] },
+      { "id": "kasten", "href": "/interieur/kasten-op-maat.html", "title": "Kasten op maat", "text": "Van inloopkast tot garderobewand: kasten die verschillende stijlen en materialen combineren tot een eigentijds geheel. Elke nis, schuine wand of lage balk wordt precies opgemeten en benut.", "img": "/assets/img/real/kast-verlicht-eetkamer-1800.jpg", "alt": "Kast op maat met verlichte nissen naast de eettafel", "tags": ["Inloopkasten", "Garderobes", "Schuine wanden"] },
+      { "id": "deuren-wanden", "href": "/interieur/deuren-en-wanden-op-maat.html", "title": "Deuren en wanden op maat", "text": "Metalen deuren en wanden met glas geven uw interieur een stijlvolle, industriële uitstraling en laten het licht vrij door de ruimte stromen. Op maat gemaakt in iedere gewenste RAL-kleur.", "img": "/assets/img/real/bruynzeel-taatsdeur-zwart-1800.jpg", "alt": "Zwarte stalen taatsdeur naast een garderobekast op maat", "tags": ["Stalen deuren", "Glazen wanden"] },
       { "id": "meubels", "href": "/interieur/meubels-op-maat.html", "title": "Meubels op maat", "text": "Van tv-meubel tot wandkast of bureau: elk meubel wordt afgestemd op uw wensen en uw ruimte, gemaakt van duurzame materialen en met oog voor detail.", "img": "/assets/img/real/maatwerk-meubel-1400.jpg", "alt": "Zithoek met meubels op maat in warm licht", "tags": ["Tv-meubels", "Wandkasten"] }
     ]
   },

@@ -81,7 +81,7 @@ module.exports = async function handler(req, res) {
     var html =
       '<div style="font-family:-apple-system,Segoe UI,sans-serif;max-width:620px;margin:0 auto;color:#272521;line-height:1.55">' +
         '<h2 style="font-weight:600;margin:0 0 6px">' + escapeHtml(titel) + "</h2>" +
-        '<p style="color:#6b655d;margin:0 0 20px">Via de website van De Vloerenspecialist. Beantwoorden gaat direct naar de klant.</p>' +
+        '<p style="color:#6b655d;margin:0 0 20px">Via de website van Vloerenspecialist Tilburg. Beantwoorden gaat direct naar de klant.</p>' +
         '<table style="border-collapse:collapse;width:100%">' +
           rows.map(function (r) {
             return '<tr><td style="padding:9px 12px 9px 0;border-top:1px solid #e7e2da;color:#6b655d;vertical-align:top;white-space:nowrap">' + escapeHtml(r[0]) +
@@ -96,7 +96,7 @@ module.exports = async function handler(req, res) {
       method: "POST",
       headers: { Authorization: "Bearer " + resendKey, "Content-Type": "application/json" },
       body: JSON.stringify({
-        from: process.env.RESEND_FROM || "Website De Vloerenspecialist <onboarding@resend.dev>",
+        from: process.env.RESEND_FROM || "Website Vloerenspecialist Tilburg <onboarding@resend.dev>",
         to: to,
         reply_to: email,
         subject: (soort === "afspraak" ? "Afspraak showroom: " : "Contact: ") + naam + (datumNL ? " (" + datumNL + ", " + dagdeel.toLowerCase() + ")" : ""),

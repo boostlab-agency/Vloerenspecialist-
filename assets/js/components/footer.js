@@ -27,7 +27,7 @@
         '<div class="wrap">' +
           '<div class="footer-top">' +
             '<div class="footer-brand">' +
-              '<a class="brand" href="/index.html"><img class="brand-logo" src="/assets/img/logo-dark.svg" alt="De Vloerenspecialist Tilburg" width="230" height="34"></a>' +
+              '<a class="brand" href="/index.html"><img class="brand-logo" src="/assets/img/logo-dark.svg" alt="Vloerenspecialist Tilburg" width="230" height="34"></a>' +
               "<p>Het interieurmerk van Tilburg, met de showroom als hart. Vier disciplines, één team, één standaard.</p>" +
               '<div class="footer-social">' +
                 '<a href="https://www.instagram.com/vloerenspecialisttilburg/" target="_blank" rel="noopener" aria-label="Instagram">' +
@@ -78,7 +78,7 @@
             "</div>" +
           "</div>" +
           '<div class="footer-bottom">' +
-            "<span>© " + new Date().getFullYear() + " De Vloerenspecialist, Tilburg</span>" +
+            "<span>© " + new Date().getFullYear() + " Vloerenspecialist Tilburg</span>" +
             '<div class="legal">' +
               '<a href="/contact.html">Contact</a>' +
               '<a href="/privacy.html">Privacy</a>' +

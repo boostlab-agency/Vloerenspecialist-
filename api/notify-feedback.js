@@ -74,7 +74,7 @@ module.exports = async function handler(req, res) {
 
     var html =
       '<div style="font-family:-apple-system,Segoe UI,sans-serif;max-width:620px;margin:0 auto;color:#20201d;line-height:1.55">' +
-        "<h2 style=\"font-weight:600;margin-bottom:4px\">Nieuwe feedback ontvangen van De Vloerenspecialist</h2>" +
+        "<h2 style=\"font-weight:600;margin-bottom:4px\">Nieuwe feedback ontvangen van Vloerenspecialist Tilburg</h2>" +
         '<p style="color:#55524b;margin-top:0">' + escapeHtml(reasonLabel) + "</p>" +
         '<p><strong>' + items.length + '</strong> nieuw' + (items.length === 1 ? "" : "e") + " feedbackpunt" + (items.length === 1 ? "" : "en") + " in deze sessie.</p>" +
         "<h3>Samenvatting</h3>" +
@@ -98,9 +98,9 @@ module.exports = async function handler(req, res) {
         "Content-Type": "application/json"
       },
       body: JSON.stringify({
-        from: process.env.RESEND_FROM || "Feedback De Vloerenspecialist <onboarding@resend.dev>",
+        from: process.env.RESEND_FROM || "Feedback Vloerenspecialist Tilburg <onboarding@resend.dev>",
         to: [NOTIFY_TO],
-        subject: "Nieuwe feedback ontvangen van De Vloerenspecialist",
+        subject: "Nieuwe feedback ontvangen van Vloerenspecialist Tilburg",
         html: html
       })
     });
@@ -201,7 +201,7 @@ function buildSummary(items) {
   });
 
   var promptText =
-    'Verwerk de volgende klantfeedback op de website "De Vloerenspecialist":\n\n' +
+    'Verwerk de volgende klantfeedback op de website "Vloerenspecialist Tilburg":\n\n' +
     lines.join("\n") +
     "\n\nGa de punten stap voor stap na, pas ze toe in de code, en meld per punt kort wat je hebt gedaan.";
 
