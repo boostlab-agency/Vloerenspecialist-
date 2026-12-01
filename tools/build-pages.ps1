@@ -69,10 +69,11 @@ $POOLS = @{
     "$($U)1761281946760-93237ce9e628", "$($U)1623658423238-8307df454e11", "$($R)gordijn-velvet-zwart-1800.jpg"
   )
   maatwerk = @(
-    "$($R)kasten-garderobe-1800.jpg", "$($R)maatwerk-meubel-1400.jpg", "$($R)visgraat-kastenwand-1800.jpg",
-    "$($U)1779648596383-fc041f8bd4da", "$($R)meubels-op-maat-1600.jpg", "$($U)1727207334719-9b40e061e8a2",
-    "$($U)1752407828514-660d6945d392", "$($U)1721742151032-e0c159fe5097", "$($U)1737898422812-54c83e3811ff",
-    "$($R)renostuc-paneelwand-1800.jpg", "$($U)1668010794777-1f0d577a70af", "$($U)1760072513393-b9d81f65dd7e"
+    "$($R)raffito-inloopkast-eiken-1800.jpg", "$($R)raffito-taatsdeuren-brons-1800.jpg", "$($R)maatkast-zwart-noten-1800.jpg",
+    "$($R)raffito-meubel-walnoot-1800.jpg", "$($R)raffito-schuifdeur-woonkamer-1800.jpg", "$($R)raffito-kast-walnoot-1800.jpg",
+    "$($R)bruynzeel-taatsdeur-zwart-1800.jpg", "$($R)raffito-hangmeubel-slaapkamer-1800.jpg", "$($R)raffito-omlijste-deuren-walnoot-1800.jpg",
+    "$($R)visgraat-kastenwand-1800.jpg", "$($R)meubels-op-maat-1600.jpg", "$($R)kasten-garderobe-1800.jpg",
+    "$($R)raffito-dressoir-eiken-1800.jpg", "$($R)raffito-glaswand-keuken-1800.jpg"
   )
 }
 
@@ -431,6 +432,31 @@ $info
 "@
   }
 
+  # ---- 8b - Film (optioneel): stille sfeervideo met link naar een merk ----
+  # "film": { "eyebrow", "h2", "text", "src", "poster", "href", "link" }
+  $film = ""
+  if ($d.film) {
+    $film = @"
+
+  <!-- 8b - Film -->
+  <section class="pr-section pr-film" data-review-id="film" data-review-label="Film">
+    <div class="wrap pr-film-grid">
+      <div class="pr-film-media">
+        <video class="vs-loop" autoplay muted loop playsinline preload="metadata" poster="$($d.film.poster)" width="1280" height="720" aria-hidden="true">
+          <source src="$($d.film.src)" type="video/mp4">
+        </video>
+      </div>
+      <div class="pr-film-copy">
+        <p class="eyebrow">$($d.film.eyebrow)</p>
+        <h2>$($d.film.h2)</h2>
+        <p>$($d.film.text)</p>
+        <a class="btn-text" href="$($d.film.href)">$($d.film.link) <span class="arrow">&rarr;</span></a>
+      </div>
+    </div>
+  </section>
+"@
+  }
+
   # ---- 9 - Merken (optioneel) ----
   $brands = ""
   if ($d.brands -and $d.brands.items.Count -gt 0) {
@@ -556,7 +582,7 @@ $info
       </div>
     </div>
   </section>
-$typesSection$featureSection$benefitsSection$mosaic$reviews$infoSection$brands
+$typesSection$featureSection$benefitsSection$mosaic$reviews$infoSection$film$brands
 
   <!-- 10 - Kom langs -->
   <section class="pr-cta" data-review-id="kom-langs" data-review-label="Kom langs">

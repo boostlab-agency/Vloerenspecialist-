@@ -76,10 +76,20 @@
       ]}
     ]
   },
+  "film": {
+    "eyebrow": "Amtico Décor × National Trust",
+    "h2": "Hout en steen, gelegd als een patroon",
+    "text": "Designvloeren van Amtico combineren hout- en steenlook in visgraat, tegels en patronen, geïnspireerd op historische landhuizen. In de showroom ziet u de dessins op ware grootte.",
+    "src": "/assets/video/amtico-national-trust-loop.mp4",
+    "poster": "/assets/video/amtico-national-trust-loop.jpg",
+    "href": "/merken/amtico.html",
+    "link": "Bekijk Amtico"
+  },
   "brands": {
     "h2": "PVC merken in onze showroom",
     "text": "We werken met merken die we kennen en vertrouwen. Bekijk per merk de collecties of kom ze in het echt vergelijken.",
     "items": [
+      { "label": "Amtico", "href": "/merken/amtico.html" },
       { "label": "Moduleo", "href": "/merken/moduleo.html" },
       { "label": "COREtec", "href": "/merken/coretec.html" },
       { "label": "Floor Life", "href": "/merken/floor-life.html" },

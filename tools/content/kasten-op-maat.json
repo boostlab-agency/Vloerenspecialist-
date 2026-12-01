@@ -8,8 +8,18 @@
   "h1": "Kasten op maat",
   "vertical": "Kasten op maat",
   "lead": "Van inloopkast tot garderobewand: kasten die verschillende stijlen en materialen combineren tot een eigentijds geheel. Elke nis, schuine wand of lage balk wordt precies opgemeten en benut.",
-  "heroImg": "/assets/img/real/kasten-garderobe-1800.jpg",
-  "heroAlt": "Inloopkast op maat met eigen verlichting",
+  "heroImg": "/assets/img/real/raffito-inloopkast-eiken-1800.jpg",
+  "heroAlt": "Inloopkast op maat in eiken met zwarte details",
+  "gallery": [
+    "/assets/img/real/raffito-kast-walnoot-1800.jpg",
+    "/assets/img/real/maatkast-noten-lades-1800.jpg",
+    "/assets/img/real/raff-inloopkast-glas-1800.jpg",
+    "/assets/img/real/raffito-omlijste-deuren-walnoot-1800.jpg",
+    "/assets/img/real/raffito-loftkast-staal-1800.jpg",
+    "/assets/img/real/raffito-uittrekbare-spiegel-1800.jpg",
+    "/assets/img/real/raffito-wand-boekenkast-1800.jpg",
+    "/assets/img/real/raffito-trapkast-olijfgroen-1800.jpg"
+  ],
   "about": {
     "eyebrow": "Over kasten op maat",
     "h2": "Een maatwerkkast met een eigen karakter",
@@ -23,8 +33,8 @@
     "eyebrow": "Vooraf zien",
     "h2": "Eerst een 3D-ontwerp, dan pas maken",
     "text": "Voordat er iets wordt gemaakt, ziet u uw kast in 3D in uw eigen ruimte. Zo kiest u met vertrouwen de indeling, materialen, grepen en verlichting, en weet u precies wat u krijgt.",
-    "img": "/assets/img/real/visgraat-kastenwand-1800.jpg",
-    "alt": "Kastenwand op maat bij een eiken visgraatvloer"
+    "img": "/assets/img/real/maatkast-zwart-noten-1800.jpg",
+    "alt": "Zwarte kast op maat met verlichte notenhouten nissen"
   },
   "benefits": {
     "h2": "Waarom een kast op maat",

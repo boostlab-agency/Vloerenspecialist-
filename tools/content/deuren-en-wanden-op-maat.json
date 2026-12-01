@@ -8,8 +8,18 @@
   "h1": "Deuren en wanden op maat",
   "vertical": "Deuren en wanden",
   "lead": "Metalen deuren en wanden met glas geven uw interieur een stijlvolle, industriële uitstraling en laten het licht vrij door de ruimte stromen. Op maat gemaakt in zwart, wit of brons.",
-  "heroImg": "https://images.unsplash.com/photo-1721742151032-e0c159fe5097",
-  "heroAlt": "Zwarte stalen deur met glas naar de woonkamer",
+  "heroImg": "/assets/img/real/raffito-schuifdeur-woonkamer-1800.jpg",
+  "heroAlt": "Stalen schuifdeuren met glas tussen woonkamer en keuken",
+  "gallery": [
+    "/assets/img/real/bruynzeel-taatsdeur-zwart-1800.jpg",
+    "/assets/img/real/raffito-dubbele-deur-zijlicht-1800.jpg",
+    "/assets/img/real/bruynzeel-taatsdeur-detail-1800.jpg",
+    "/assets/img/real/raffito-glaswand-keuken-1800.jpg",
+    "/assets/img/real/raffito-taatsdeur-zijlichten-brons-1800.jpg",
+    "/assets/img/real/bruynzeel-scheidingswand-1800.jpg",
+    "/assets/img/real/raffito-schuifdeur-ensuite-1800.jpg",
+    "/assets/img/real/raffito-barndeur-werkplek-1800.jpg"
+  ],
   "about": {
     "eyebrow": "Over deuren en wanden op maat",
     "h2": "Industrieel, licht en elegant",
@@ -23,8 +33,8 @@
     "eyebrow": "Vooraf zien",
     "h2": "Eerst een 3D-ontwerp, dan pas maken",
     "text": "Voordat er iets wordt gemaakt, ziet u uw deur of wand in 3D in uw eigen ruimte. Zo kiest u met vertrouwen de indeling, de kleur en de afwerking, en weet u precies wat u krijgt.",
-    "img": "https://images.unsplash.com/photo-1779648596383-fc041f8bd4da",
-    "alt": "Slaapkamer met een houten kastenwand op maat"
+    "img": "/assets/img/real/raffito-taatsdeuren-brons-1800.jpg",
+    "alt": "Bronskleurige taatsdeuren met rookglas in de hal"
   },
   "benefits": {
     "h2": "Waarom deuren en wanden op maat",

@@ -368,3 +368,19 @@ html.reduced-motion .reveal { opacity: 1; transform: none; }
 .appt-steps li::before { content: counter(s); position: absolute; left: 0; top: 10px; width: 26px; height: 26px; border-radius: 50%; border: 1px solid var(--ink); display: grid; place-items: center; font-size: 12px; font-weight: 600; }
 .appt-steps b { font-size: 15px; font-weight: 600; }
 .appt-steps span { font-size: 14px; color: var(--ink-soft); line-height: 1.6; }
+
+/* ---- Merkpagina: film en split-blok (Amtico, dec. 2026) ---- */
+.brand-film { padding: clamp(56px, 6vw, 96px) 0 0; }
+.brand-film-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px 40px; flex-wrap: wrap; margin-bottom: 24px; }
+.brand-film-head h2 { margin: 0; }
+.brand-film-head p { margin: 0; max-width: 46ch; color: var(--ink-soft); }
+.brand-film-frame { position: relative; background: #1c140d; aspect-ratio: 16 / 9; overflow: hidden; }
+.brand-film-frame video { display: block; width: 100%; height: 100%; object-fit: cover; }
+.brand-split { padding: clamp(56px, 6vw, 96px) 0 0; }
+.brand-split-grid { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: clamp(32px, 5vw, 80px); align-items: center; }
+.brand-split-media { position: relative; aspect-ratio: 16 / 10; overflow: hidden; background: var(--surface-2); }
+.brand-split-media video { width: 100%; height: 100%; object-fit: cover; display: block; }
+.brand-split-media::after { content: ""; position: absolute; inset: 12px; border: 1px solid rgba(255,255,255,.45); pointer-events: none; }
+.brand-split-copy h2 { margin: 0 0 16px; }
+.brand-split-copy p:not(.eyebrow) { color: var(--ink-soft); line-height: 1.75; margin: 0 0 26px; }
+@media (max-width: 900px) { .brand-split-grid { grid-template-columns: 1fr; } }

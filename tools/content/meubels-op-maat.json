@@ -8,8 +8,16 @@
   "h1": "Meubels op maat",
   "vertical": "Meubels op maat",
   "lead": "Van tv-meubel tot wandkast of bureau: elk meubel wordt afgestemd op uw wensen en uw ruimte, gemaakt van duurzame materialen en met oog voor detail.",
-  "heroImg": "/assets/img/real/meubels-op-maat-1600.jpg",
-  "heroAlt": "Lichte woonkamer met meubels op maat en ronde salontafels",
+  "heroImg": "/assets/img/real/raffito-meubel-walnoot-1800.jpg",
+  "heroAlt": "Laag dressoir op maat in walnoot in een lichte woonkamer",
+  "gallery": [
+    "/assets/img/real/raffito-dressoir-eiken-1800.jpg",
+    "/assets/img/real/raffito-metalen-deur-dressoir-1800.jpg",
+    "/assets/img/real/raffito-kastenwand-bordeaux-1800.jpg",
+    "/assets/img/real/raffito-boekenkast-detail-1800.jpg",
+    "/assets/img/real/raffito-kastenwand-beige-1800.jpg",
+    "/assets/img/real/maatkast-zwart-noten-1800.jpg"
+  ],
   "about": {
     "eyebrow": "Over meubels op maat",
     "h2": "Vakmanschap, klasse en topkwaliteit",
@@ -23,8 +31,8 @@
     "eyebrow": "Vooraf zien",
     "h2": "Eerst een 3D-ontwerp, dan pas maken",
     "text": "Voordat er iets wordt gemaakt, ziet u uw meubel in 3D in uw eigen ruimte. Zo kiest u met vertrouwen de indeling, materialen, grepen en verlichting, en weet u precies wat u krijgt.",
-    "img": "https://images.unsplash.com/photo-1779648596383-fc041f8bd4da",
-    "alt": "Slaapkamer met een houten kastenwand op maat"
+    "img": "/assets/img/real/raffito-hangmeubel-slaapkamer-1800.jpg",
+    "alt": "Zwevend meubel op maat in eiken in de slaapkamer"
   },
   "benefits": {
     "h2": "Waarom een meubel op maat",
