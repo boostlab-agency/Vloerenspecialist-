@@ -218,7 +218,7 @@ Get-ChildItem (Join-Path $PSScriptRoot "content\*.json") | ForEach-Object {
   elseif ($d.file -match "behang|renostuc" -or $inheritFrom -eq "behang.json") { $poolName = "behang" }
   elseif ($d.file -match "raamdecoratie|gordijn|jaloezie" -or $inheritFrom -eq "raamdecoratie.json") { $poolName = "raam" }
   $used = @{}
-  foreach ($s in @($d.heroImg, $d.feature.img, $d.cta.img, $d.introImg, $d.introSmallImg, $d.benefitsImg) + @($d.mosaic)) { if ($s) { $used[(Key $s)] = 1 } }
+  foreach ($s in @($d.heroImg, $d.feature.img, $d.featureImg, $d.cta.img, $d.introImg, $d.introSmallImg, $d.benefitsImg, $d.infoImg) + @($d.mosaic)) { if ($s) { $used[(Key $s)] = 1 } }
   $cands = @()
   if ($d.gallery) { $cands += $d.gallery }
   if ($d.types) { $d.types.items | Where-Object { $_.img } | ForEach-Object { $used[(Key $_.img)] = 1 } }
@@ -303,13 +303,16 @@ $types
   # ---- 4 - Uitgelicht ----
   $featureSection = ""
   if ($d.feature) {
+    # "featureImg"/"featureAlt": eigen foto voor Uitgelicht, ook als het blok wordt overgenomen van de hoofdpagina.
+    $ftImg = if ($d.featureImg) { $d.featureImg } else { $d.feature.img }
+    $ftAlt = if ($d.featureAlt) { $d.featureAlt } elseif ($d.featureImg) { $alt } else { $d.feature.alt }
     $featureSection = @"
 
   <!-- 4 - Uitgelicht: grote foto op een beige vlak -->
   <section class="pr-feature" data-review-id="uitgelicht" data-review-label="Uitgelicht">
     <div class="wrap pr-feature-grid">
       <div class="pr-feature-media">
-        <img $(ImgAttrs $d.feature.img 1600 $SZ.feature) alt="$($d.feature.alt)" loading="lazy">
+        <img $(ImgAttrs $ftImg 1600 $SZ.feature) alt="$ftAlt" loading="lazy">
       </div>
       <div class="pr-feature-copy">
         <p class="eyebrow">$($d.feature.eyebrow)</p>
@@ -401,7 +404,9 @@ $reviewItems
   # ---- 8 - Goed om te weten: uitklapvragen met een foto ernaast ----
   $infoSection = ""
   if ($d.info -and $d.info.rows.Count -gt 0) {
-    $fImg = NextImg
+    # "infoImg": vaste foto bij Meer weten, anders de volgende uit de wachtrij.
+    $fImg = if ($d.infoImg) { $d.infoImg } else { NextImg }
+    $fAlt = if ($d.infoAlt) { $d.infoAlt } else { $alt }
     $first = $true
     $info = ($d.info.rows | ForEach-Object {
       $id = if ($_.id) { " id=""$($_.id)""" } else { "" }
@@ -424,7 +429,7 @@ $reviewItems
       <div class="pr-faq-aside">
         <h2>$($d.info.h2)</h2>
         <p class="eyebrow">Goed om te weten</p>
-        <div class="pr-faq-media"><img $(ImgAttrs $fImg 900 $SZ.faq) alt="$alt" loading="lazy"></div>
+        <div class="pr-faq-media"><img $(ImgAttrs $fImg 900 $SZ.faq) alt="$fAlt" loading="lazy"></div>
         <p class="pr-faq-ask">Staat uw vraag er niet bij? Bel <a href="tel:+31135368598">013 - 536 85 98</a> of <a href="/contact.html">stuur ons een bericht</a>.</p>
       </div>
       <div class="pr-faq">
