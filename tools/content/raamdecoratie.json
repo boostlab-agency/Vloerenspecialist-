@@ -16,7 +16,7 @@
   "featureAlt": "Moodboard met gordijnstoffen en sfeerbeelden",
   "benefitsImg": "/assets/img/real/raamdecoratie-vitrage-hal-1800.jpg",
   "benefitsAlt": "Lichte vitrage op maat in een hal",
-  "mosaic": ["/assets/img/real/raamdecoratie-stalen-favorieten-1800.jpg", "/assets/img/real/raamdecoratie-mart-visser-blauw-1800.jpg", "/assets/img/real/raamdecoratie-improve-vitrage-1800.jpg", "https://images.unsplash.com/photo-1689155627959-03a8e553ef33"],
+  "mosaic": ["/assets/img/real/raamdecoratie-stalen-favorieten-1800.jpg", "/assets/img/real/raamdecoratie-mart-visser-blauw-1800.jpg", "/assets/img/real/raamdecoratie-improve-vitrage-1800.jpg", "/assets/img/real/jaloezieen-hout-eetkamer-1800.jpg"],
   "about": {
     "eyebrow": "Over raamdecoratie",
     "h2": "Licht en privacy, precies naar uw wens",
@@ -31,7 +31,7 @@
     "h2": "Vier manieren om het licht te regelen",
     "text": "Voel de stoffen en probeer de bediening in de showroom, of bekijk de stalen bij u thuis.",
     "items": [
-      { "id": "jaloezieen", "href": "/interieur/jaloezieen.html", "title": "Jaloezieën", "text": "Kantel de lamellen en bepaal precies hoeveel licht en inkijk u toelaat. In hout, kunststof of aluminium.", "img": "/assets/img/real/jaloezieen-hout-eetkamer-1800.jpg", "alt": "Houten jaloezieën in een eetkamer" },
+      { "id": "jaloezieen", "href": "/interieur/jaloezieen.html", "title": "Jaloezieën", "text": "Kantel de lamellen en bepaal precies hoeveel licht en inkijk u toelaat. In hout, kunststof of aluminium.", "img": "/assets/img/real/jaloezie-hout-donker-product-1800.jpg", "alt": "Donkere houten jaloezie met ladderband" },
       { "id": "rolgordijnen", "href": "/interieur/rolgordijnen.html", "title": "Rolgordijnen", "text": "Strak en praktisch: lichtdoorlatend of volledig verduisterend, handmatig of elektrisch bediend.", "img": "https://images.unsplash.com/photo-1776261293170-66fd3b09273e", "alt": "Grijs rolgordijn voor een modern raam" },
       { "id": "plissegordijnen", "href": "/interieur/plissegordijnen.html", "title": "Plisségordijnen", "text": "Van boven en van onderen te bedienen en passend in lastige raamvormen. Isoleert bovendien uitstekend.", "img": "https://images.unsplash.com/photo-1682421938316-4b186e25174c", "alt": "Schaduw van een plant op een linnen gordijn" },
       { "id": "vouwgordijnen", "href": "/interieur/vouwgordijnen.html", "title": "Vouwgordijnen", "text": "Zachte plooien van stof die het raam warm afmaken, van luchtig linnen tot verduisterend.", "img": "https://images.unsplash.com/photo-1779078652928-6d941878d32e", "alt": "Vouwgordijn boven een raam in een slaapkamer" }

@@ -8,8 +8,17 @@
   "h1": "Traprenovatie",
   "vertical": "Traprenovatie",
   "lead": "Een nieuwe vloer verdient een trap die erbij past. Wij bekleden uw bestaande trap met dezelfde uitstraling als uw vloer, zodat beneden en boven één geheel worden. Zonder sloopwerk en met montage door ons eigen team.",
-  "heroImg": "https://images.pexels.com/photos/6032422/pexels-photo-6032422.jpeg",
-  "heroAlt": "Verlichte eikenhouten trap in een moderne woning",
+  "heroImg": "/assets/img/real/traprenovatie-pvc-cashew-oak-hal-1800.jpg",
+  "heroAlt": "Trap met PVC-treden in cashew eiken en sfeerverlichting in de hal",
+  "introImg": "/assets/img/real/traprenovatie-pvc-licht-eiken-detail-1800.jpg",
+  "introAlt": "Detail van een gerenoveerde trap met PVC-treden in licht eiken",
+  "introSmallImg": "/assets/img/real/traprenovatie-belakos-licht-eiken-1800.jpg",
+  "featureImg": "/assets/img/real/traprenovatie-floer-overzettreden-eiken-1800.jpg",
+  "featureAlt": "Trap met overzettreden van onbehandeld eiken",
+  "benefitsImg": "/assets/img/real/traprenovatie-floer-overzettreden-eiken-2-1800.jpg",
+  "benefitsAlt": "Eiken overzettreden op een open trap",
+  "mosaic": ["/assets/img/real/traprenovatie-pvc-beton-hal-1800.jpg", "/assets/img/real/traprenovatie-zwarte-trap-verlichting-1800.jpg", "https://images.unsplash.com/photo-1562582664-8a8803c031ca", "/assets/img/real/traprenovatie-beton-antraciet-open-trap-1800.jpg"],
+  "infoImg": "https://images.unsplash.com/photo-1560506267-6dcb84978bf6",
   "gallery": [
     "https://images.unsplash.com/photo-1653520108022-329b0f64e08f",
     "https://images.unsplash.com/photo-1732321221818-3bb8fdd9052d",
@@ -34,7 +43,7 @@
       { "title": "PVC traprenovatie", "text": "Slijtvast, stil en eenvoudig schoon te houden. Mooi in combinatie met een PVC vloer in dezelfde kleur.", "tags": ["Stil", "Onderhoudsarm"], "img": "https://images.pexels.com/photos/15758635/pexels-photo-15758635.jpeg", "alt": "Trap met houtlook treden en witte spijlen" },
       { "title": "Laminaat traprenovatie", "text": "Een sterke, voordelige afwerking met een houtlook die aansluit op uw laminaatvloer.", "tags": ["Voordelig"], "img": "https://images.pexels.com/photos/3805102/pexels-photo-3805102.jpeg", "alt": "Trappenhuis met houten treden van bovenaf" },
       { "title": "Houten traptreden", "text": "De warme uitstraling van echt hout, passend bij een houten of hybride houtenvloer.", "tags": ["Echt hout"], "img": "https://images.unsplash.com/photo-1732321221818-3bb8fdd9052d", "alt": "Eikenhouten traptreden langs een witte wand" },
-      { "title": "Trap met tapijt", "text": "Zacht onder de voeten en geluiddempend. Prettig in huizen met kinderen.", "tags": ["Zacht", "Geluiddempend"] }
+      { "title": "Trap met tapijt", "text": "Zacht onder de voeten en geluiddempend. Prettig in huizen met kinderen.", "tags": ["Zacht", "Geluiddempend"], "img": "/assets/img/real/traprenovatie-tapijt-1800.jpg", "alt": "Trap bekleed met grijs tapijt" }
     ]
   },
   "feature": {
