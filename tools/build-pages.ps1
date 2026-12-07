@@ -162,10 +162,24 @@ function Variants([string]$url) {
     Sort-Object @{ Expression = { (LocalDims $_)[0] } }, @{ Expression = { $_ -ne $url } } |
     Where-Object { $vw = (LocalDims $_)[0]; if ($widths.ContainsKey($vw)) { $false } else { $widths[$vw] = 1; $true } })
 }
-function ImgAttrs([string]$src, [int]$w, [string]$sizes) {
+# Verhouding (breedte/hoogte) van elk fotovak zoals het op desktop en mobiel getoond wordt.
+# Een liggende foto in een staand vak wordt bijgesneden en dus ingezoomd; dan moet de
+# browser een groter bestand kiezen dan de breedte van het vak doet vermoeden.
+$SLOT_RATIO = @{ introBig = 1.25; introSmall = 0.75; feature = 1.33; split = 0.8; mosaicBig = 0.85; mosaic = 0.88; mosaicWide = 1.67; faq = 1.33; cta = 0.67 }
+function ScaleSizes([string]$sizes, [double]$f) {
+  if ($f -le 1.01) { return $sizes }
+  return (($sizes -split ",\s*") | ForEach-Object {
+    if ($_ -match "^(.*?)(\d+(?:\.\d+)?)(px|vw)$") { "$($Matches[1])$([int][math]::Ceiling([double]$Matches[2] * $f))$($Matches[3])" } else { $_ }
+  }) -join ", "
+}
+function ImgAttrs([string]$src, [int]$w, [string]$sizes, [string]$slot = "") {
   $url = Img $src $w
   $a = "src=""$url"""
   $vs = Variants $url
+  if ($slot -and $SLOT_RATIO.ContainsKey($slot) -and $vs.Count -gt 1) {
+    $big = LocalDims $vs[-1]
+    if ($big) { $sizes = ScaleSizes $sizes ((($big[0] / $big[1]) / $SLOT_RATIO[$slot])) }
+  }
   if ($vs.Count -gt 1 -and $sizes) {
     $a += " srcset=""" + (($vs | ForEach-Object { "$_ $((LocalDims $_)[0])w" }) -join ", ") + """ sizes=""$sizes"""
   }
@@ -175,16 +189,16 @@ function ImgAttrs([string]$src, [int]$w, [string]$sizes) {
 }
 $SZ = @{
   hero       = "100vw"
-  introBig   = "(max-width: 900px) 75vw, 540px"
+  introBig   = "(max-width: 900px) 75vw, 590px"
   introSmall = "(max-width: 900px) 40vw, 280px"
   type       = "(max-width: 640px) 70vw, (max-width: 1100px) 50vw, 440px"
-  feature    = "(max-width: 900px) 92vw, 760px"
-  split      = "(max-width: 900px) 92vw, 600px"
-  mosaicBig  = "(max-width: 900px) 92vw, 540px"
+  feature    = "(max-width: 900px) 92vw, 840px"
+  split      = "(max-width: 900px) 92vw, 650px"
+  mosaicBig  = "(max-width: 900px) 92vw, 600px"
   mosaic     = "(max-width: 900px) 45vw, 390px"
   mosaicWide = "(max-width: 900px) 92vw, 790px"
   faq        = "500px"
-  cta        = "(max-width: 900px) 92vw, 740px"
+  cta        = "(max-width: 900px) 92vw, 810px"
   rel        = "(max-width: 640px) 40vw, (max-width: 1100px) 45vw, 280px"
 }
 
@@ -312,7 +326,7 @@ $types
   <section class="pr-feature" data-review-id="uitgelicht" data-review-label="Uitgelicht">
     <div class="wrap pr-feature-grid">
       <div class="pr-feature-media">
-        <img $(ImgAttrs $ftImg 1600 $SZ.feature) alt="$ftAlt" loading="lazy">
+        <img $(ImgAttrs $ftImg 1600 $SZ.feature "feature") alt="$ftAlt" loading="lazy">
       </div>
       <div class="pr-feature-copy">
         <p class="eyebrow">$($d.feature.eyebrow)</p>
@@ -339,7 +353,7 @@ $types
   <section class="pr-section pr-split-sec" data-review-id="voordelen" data-review-label="Voordelen">
     <div class="wrap pr-split">
       <div class="pr-split-media">
-        <img $(ImgAttrs $bImg 1400 $SZ.split) alt="$bAlt" loading="lazy">
+        <img $(ImgAttrs $bImg 1400 $SZ.split "split") alt="$bAlt" loading="lazy">
         <p class="pr-split-note">Liever zelf voelen en vergelijken? <a href="/showroom.html">Kom langs in de showroom</a></p>
       </div>
       <div class="pr-split-copy">
@@ -369,10 +383,10 @@ $benefits
         <p class="pr-head-text">Een greep uit wat er mogelijk is met $($d.name.ToLower()). In onze showroom ziet u alles op ware grootte, in complete woonopstellingen. <a class="btn-text" href="/inspiratie/projecten.html">Bekijk projecten <span class="arrow">&rarr;</span></a></p>
       </div>
       <div class="pr-mosaic">
-        <figure class="is-big"><img $(ImgAttrs $m[0] 1400 $SZ.mosaicBig) alt="$alt" loading="lazy"></figure>
-        <figure><img $(ImgAttrs $m[1] 900 $SZ.mosaic) alt="$alt" loading="lazy"></figure>
-        <figure><img $(ImgAttrs $m[2] 900 $SZ.mosaic) alt="$alt" loading="lazy"></figure>
-        <figure class="is-wide"><img $(ImgAttrs $m[3] 1400 $SZ.mosaicWide) alt="$alt" loading="lazy"></figure>
+        <figure class="is-big"><img $(ImgAttrs $m[0] 1400 $SZ.mosaicBig "mosaicBig") alt="$alt" loading="lazy"></figure>
+        <figure><img $(ImgAttrs $m[1] 900 $SZ.mosaic "mosaic") alt="$alt" loading="lazy"></figure>
+        <figure><img $(ImgAttrs $m[2] 900 $SZ.mosaic "mosaic") alt="$alt" loading="lazy"></figure>
+        <figure class="is-wide"><img $(ImgAttrs $m[3] 1400 $SZ.mosaicWide "mosaicWide") alt="$alt" loading="lazy"></figure>
       </div>
     </div>
   </section>
@@ -429,7 +443,7 @@ $reviewItems
       <div class="pr-faq-aside">
         <h2>$($d.info.h2)</h2>
         <p class="eyebrow">Goed om te weten</p>
-        <div class="pr-faq-media"><img $(ImgAttrs $fImg 900 $SZ.faq) alt="$fAlt" loading="lazy"></div>
+        <div class="pr-faq-media"><img $(ImgAttrs $fImg 900 $SZ.faq "faq") alt="$fAlt" loading="lazy"></div>
         <p class="pr-faq-ask">Staat uw vraag er niet bij? Bel <a href="tel:+31135368598">013 - 536 85 98</a> of <a href="/contact.html">stuur ons een bericht</a>.</p>
       </div>
       <div class="pr-faq">
@@ -578,8 +592,8 @@ $info
   <section class="pr-section pr-intro" data-review-id="over" data-review-label="Over $($d.name)">
     <div class="wrap pr-intro-grid">
       <div class="pr-intro-media">
-        <img class="pr-intro-big" $(ImgAttrs $introBig 1400 $SZ.introBig) alt="$introAlt" loading="lazy">
-        <img class="pr-intro-small" $(ImgAttrs $introSmall 900 $SZ.introSmall) alt="" loading="lazy">
+        <img class="pr-intro-big" $(ImgAttrs $introBig 1400 $SZ.introBig "introBig") alt="$introAlt" loading="lazy">
+        <img class="pr-intro-small" $(ImgAttrs $introSmall 900 $SZ.introSmall "introSmall") alt="" loading="lazy">
       </div>
       <div class="pr-intro-copy">
         <h2>$($d.about.h2)</h2>
@@ -606,7 +620,7 @@ $typesSection$featureSection$benefitsSection$mosaic$reviews$infoSection$film$bra
         </div>
       </div>
       <div class="pr-cta-media">
-        <img $(ImgAttrs $d.cta.img 1400 $SZ.cta) alt="$($d.cta.alt)" loading="lazy">
+        <img $(ImgAttrs $d.cta.img 1400 $SZ.cta "cta") alt="$($d.cta.alt)" loading="lazy">
       </div>
     </div>
   </section>
