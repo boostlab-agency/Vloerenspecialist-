@@ -12,6 +12,10 @@
   "lead": "Strak en praktisch: lichtdoorlatend of volledig verduisterend, handmatig of elektrisch bediend. Op maat gemaakt voor uw ramen.",
   "heroImg": "https://images.unsplash.com/photo-1776261293170-66fd3b09273e",
   "heroAlt": "Grijs rolgordijn voor een modern raam",
+  "infoImg": "https://images.unsplash.com/photo-1682421938316-4b186e25174c",
+  "mosaic": ["/assets/img/real/rolgordijn-kinderkamer-groen-1800.jpg", "/assets/img/real/rolgordijn-woonkamer-roze-1800.jpg", "/assets/img/real/mv-rose-1400.jpg", "/assets/img/real/rolgordijn-screen-schuifpui-1800.jpg"],
+  "benefitsAlt": "Rolgordijn op maat in een zithoek met uitzicht op het bos",
+  "benefitsImg": "/assets/img/real/rolgordijn-zithoek-bos-1800.jpg",
   "featureImg": "/assets/img/real/rolgordijn-woonkamer-1800.jpg",
   "featureAlt": "Licht rolgordijn voor het raam in een woonkamer",
   "about": {

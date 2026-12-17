@@ -10,6 +10,10 @@
   "lead": "Een kast, deur of meubel dat precies past: tot in de hoek, onder de schuine wand en rond de lage balk. Wij ontwerpen, maken en plaatsen interieur op maat dat aansluit bij uw woning en uw stijl, met 20 jaar garantie op onze producten.",
   "heroImg": "/assets/img/real/raffito-kast-walnoot-1800.jpg",
   "heroAlt": "Walnoten kast op maat naast een open keuken",
+  "infoImg": "/assets/img/real/raffito-omlijste-deuren-walnoot-1800.jpg",
+  "mosaic": ["/assets/img/real/maatkast-zwart-noten-1800.jpg", "/assets/img/real/raffito-meubel-walnoot-1800.jpg", "/assets/img/real/raffito-schuifdeur-woonkamer-1800.jpg", "/assets/img/real/interieur-delihome-schuine-wand-1800.jpg"],
+  "featureAlt": "Inloopkast op maat met open vakken en geïntegreerde verlichting",
+  "featureImg": "/assets/img/real/raffito-inloopkast-close-1800.jpg",
   "benefitsImg": "/assets/img/real/inloopkast-schuine-wand-1800.jpg",
   "benefitsAlt": "Inloopkast op maat onder een schuine wand in de slaapkamer",
   "about": {
@@ -28,7 +32,7 @@
     "items": [
       { "id": "kasten", "href": "/interieur/kasten-op-maat.html", "title": "Kasten op maat", "text": "Van inloopkast tot garderobewand: kasten die verschillende stijlen en materialen combineren tot een eigentijds geheel. Elke nis, schuine wand of lage balk wordt precies opgemeten en benut.", "img": "/assets/img/real/kast-verlicht-eetkamer-1800.jpg", "alt": "Kast op maat met verlichte nissen naast de eettafel", "tags": ["Inloopkasten", "Garderobes", "Schuine wanden"] },
       { "id": "deuren-wanden", "href": "/interieur/deuren-en-wanden-op-maat.html", "title": "Deuren en wanden op maat", "text": "Metalen deuren en wanden met glas geven uw interieur een stijlvolle, industriële uitstraling en laten het licht vrij door de ruimte stromen. Op maat gemaakt in iedere gewenste RAL-kleur.", "img": "/assets/img/real/bruynzeel-taatsdeur-zwart-1800.jpg", "alt": "Zwarte stalen taatsdeur naast een garderobekast op maat", "tags": ["Stalen deuren", "Glazen wanden"] },
-      { "id": "meubels", "href": "/interieur/meubels-op-maat.html", "title": "Meubels op maat", "text": "Van tv-meubel tot wandkast of bureau: elk meubel wordt afgestemd op uw wensen en uw ruimte, gemaakt van duurzame materialen en met oog voor detail.", "img": "/assets/img/real/maatwerk-meubel-1400.jpg", "alt": "Zithoek met meubels op maat in warm licht", "tags": ["Tv-meubels", "Wandkasten"] }
+      { "id": "meubels", "href": "/interieur/meubels-op-maat.html", "title": "Meubels op maat", "text": "Van tv-meubel tot wandkast of bureau: elk meubel wordt afgestemd op uw wensen en uw ruimte, gemaakt van duurzame materialen en met oog voor detail.", "img": "/assets/img/real/raffito-meubel-hotel-chique-inktblauw-1800.jpg", "alt": "Inktblauw meubel op maat met marmer in een woonkamer", "tags": ["Tv-meubels", "Wandkasten"] }
     ]
   },
   "feature": {
@@ -69,7 +73,7 @@
   "cta": {
     "h2": "Bespreek uw maatwerk in de showroom",
     "text": "Kom langs voor persoonlijk advies en bekijk materialen, grepen en afwerkingen in het echt.",
-    "img": "https://images.unsplash.com/photo-1768332572728-2fff6ecbd6b6",
-    "alt": "Warm verlichte woonopstelling in de showroom"
+    "img": "/assets/img/real/raffito-kast-basalt-zwart-omlijst-1800.jpg",
+    "alt": "Kastenwand op maat in basalt zwart met omlijste deuren"
   }
 }
