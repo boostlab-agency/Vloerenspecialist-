@@ -11,7 +11,7 @@
   "heroImg": "https://images.unsplash.com/photo-1716315325541-776e39f9725f",
   "heroAlt": "PVC vloer in houtlook in een moderne woonkamer",
   "infoImg": "https://images.unsplash.com/photo-1795239826280-855c34e787cb",
-  "mosaic": ["/assets/img/real/pvc-visgraat-hal-trap-1800.jpg", "https://images.unsplash.com/photo-1722942116037-97e84b56c990", "https://images.unsplash.com/photo-1546940084-6333670a0666", "https://images.unsplash.com/photo-1767634920578-fec1a2580c00"],
+  "mosaic": ["/assets/img/real/pvc-visgraat-hal-trap-1800.jpg", "/assets/img/real/pvc-tegel-betonlook-beige-1800.jpg", "https://images.unsplash.com/photo-1546940084-6333670a0666", "https://images.unsplash.com/photo-1767634920578-fec1a2580c00"],
   "benefitsAlt": "PVC-vloer in eikenlook met keramieken vazen en pampasgras",
   "benefitsImg": "/assets/img/real/pvc-credenza-eiken-stripwood-1800.jpg",
   "about": {
@@ -31,15 +31,15 @@
       { "title": "Plak PVC", "text": "Dunne stroken die volledig op een egale ondervloer worden verlijmd. Heel stil, zeer stabiel en de beste keuze in combinatie met vloerverwarming.", "tags": ["Stil", "Vloerverwarming"] },
       { "title": "Klik PVC", "text": "Planken met een kliksysteem die zwevend of verlijmd gelegd kunnen worden. Snel geplaatst en later ook weer eenvoudig te vervangen.", "tags": ["Snel gelegd"] },
       { "title": "Rigid core", "text": "PVC met een stijve, massieve kern. Vergevingsgezind bij kleine oneffenheden in de ondervloer en extra stabiel bij temperatuurverschillen.", "tags": ["Extra stabiel"] },
-      { "title": "Tegels in steenlook", "text": "Grote PVC tegels met de uitstraling van beton, leisteen of marmer. De rust van steen, maar warmer en zachter onder de voeten.", "tags": ["Betonlook", "Marmerlook"] }
+      { "title": "Tegels in steenlook", "text": "Grote PVC tegels met de uitstraling van beton, leisteen of marmer. De rust van steen, maar warmer en zachter onder de voeten.", "tags": ["Betonlook", "Marmerlook"], "img": "/assets/img/real/pvc-tegel-betonlook-grijs-1800.jpg" }
     ]
   },
   "feature": {
     "eyebrow": "Inspiratie",
     "h2": "Ook in visgraat en Hongaarse punt",
     "text": "Een legpatroon maakt van een vloer een blikvanger. PVC is verkrijgbaar in visgraat en Hongaarse punt, met dezelfde onderhoudsvriendelijkheid als een gewone plank. In de showroom ziet u de patronen op ware grootte in complete woonopstellingen.",
-    "img": "/assets/img/real/pvc-visgraat-slaapkamer-1800.jpg",
-    "alt": "Lichte PVC-visgraatvloer in een sfeervolle slaapkamer"
+    "img": "/assets/img/real/pvc-hongaarse-punt-natuur-eiken-1800.jpg",
+    "alt": "Lichte PVC-vloer in Hongaarse punt, natuur eiken"
   },
   "benefits": {
     "h2": "Waarom kiezen voor PVC",

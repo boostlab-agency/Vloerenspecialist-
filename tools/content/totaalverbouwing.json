@@ -13,7 +13,7 @@
   "benefitsImg": "https://images.unsplash.com/photo-1785333765025-3796bb7d1ce2",
   "infoImg": "https://images.unsplash.com/photo-1586374574216-20c5d3a466ee",
   "mosaic": ["https://images.unsplash.com/photo-1722942117261-ec876f53cc5b", "https://images.unsplash.com/photo-1562582664-8a8803c031ca", "https://images.unsplash.com/photo-1716315325541-776e39f9725f", "https://images.unsplash.com/photo-1560506267-6dcb84978bf6"],
-  "introSmallImg": "/assets/img/real/totaalverbouwing-gietvloer-werk-1800.jpg",
+  "introSmallImg": "/assets/img/real/totaalverbouwing-gietvloer-aanbrengen-1800.jpg",
   "gallery": [
     "/assets/img/real/visgraat-kastenwand-1800.jpg",
     "/assets/img/real/meubels-op-maat-1600.jpg",
@@ -40,8 +40,8 @@
       { "title": "Vloeren verwijderen", "img": "/assets/img/real/maatwerk-meubel-1400.jpg", "text": "Wij halen uw oude vloer, tegels of vloerbedekking eruit, zodat de ondergrond klaar is voor de volgende stap.", "tags": ["Voorbereiding"] },
       { "title": "Beton storten en egaliseren", "text": "Een vlakke, stevige ondergrond is de basis voor elke nieuwe vloer.", "img": "/assets/img/real/totaalverbouwing-egaliseren-werk-1800.jpg", "alt": "Vakman van Vloerenspecialist Tilburg aan het werk bij het egaliseren van de ondervloer", "tags": ["Ondergrond"] },
       { "title": "Vloerverwarming", "img": "https://images.unsplash.com/photo-1724931498964-a1f392ba9ace", "text": "Vloerverwarming leggen voordat de nieuwe vloer erop komt. Wij adviseren welke vloeren daar geschikt voor zijn.", "tags": ["Comfort"] },
-      { "title": "Nieuwe vloer en trap", "text": "PVC, laminaat, visgraat, hout, tegels of gietvloer, met de trap in dezelfde uitstraling.", "tags": ["Vloeren", "Traprenovatie"], "href": "/vloeren/index.html", "more": "Bekijk alle vloeren", "img": "/assets/img/real/visgraat-detail-1400.jpg", "alt": "Lichte visgraatvloer" },
-      { "title": "Wand, raam en maatwerk", "text": "Renostuc, behang, raamdecoratie, maatwerkkasten en stalen deuren maken de ruimte af.", "tags": ["Afwerking"], "href": "/interieur/index.html", "more": "Meer over interieur op maat", "img": "/assets/img/real/visgraat-kastenwand-1800.jpg", "alt": "Eetkamer met visgraatvloer en een kastenwand op maat" }
+      { "title": "Nieuwe vloer en trap", "text": "PVC, laminaat, visgraat, hout, tegels of gietvloer, met de trap in dezelfde uitstraling.", "tags": ["Vloeren", "Traprenovatie"], "href": "/vloeren/index.html", "more": "Bekijk alle vloeren", "img": "/assets/img/real/trap-overzettreden-eiken-klant-1800.jpg", "alt": "Trap met eiken overzettreden en een lichte visgraatvloer" },
+      { "title": "Wand, raam en maatwerk", "text": "Renostuc, behang, raamdecoratie, maatwerkkasten en stalen deuren maken de ruimte af.", "tags": ["Afwerking"], "href": "/interieur/index.html", "more": "Meer over interieur op maat", "img": "/assets/img/real/kastenwand-spiegel-maatwerk-1800.jpg", "alt": "Kastenwand op maat met spiegel en open garderobe" }
     ]
   },
   "feature": {
