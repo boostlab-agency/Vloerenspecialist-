@@ -422,3 +422,6 @@ html.is-intro .pr-hero-title { animation-play-state: paused; }
   .pr-flip .pr-film-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); }
   .pr-flip .pr-film-media { order: 2; }
 }
+
+/* Video als hero (bijv. Amtico): vult het kader net als de foto. */
+.pr-hero-media > video.pr-hero-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
