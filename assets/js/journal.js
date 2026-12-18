@@ -19,7 +19,7 @@
     cards.forEach(function (card) {
       var cat = card.getAttribute("data-cat");
       var text = card.getAttribute("data-search") || "";
-      var matchesCat = activeCat === "alle" || cat === activeCat;
+      var matchesCat = activeCat === "alle" || (" " + (cat || "") + " ").indexOf(" " + activeCat + " ") !== -1;
       var matchesQuery = !q || text.indexOf(q) !== -1;
       var show = matchesCat && matchesQuery;
       card.style.display = show ? "" : "none";
