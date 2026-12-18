@@ -6,10 +6,12 @@
 <title>Lifestyle gordijnen — Merken — Vloerenspecialist Tilburg</title>
 <meta name="description" content="Lifestyle gordijnen: eigentijdse gordijnstoffen die eenvoudig meebewegen met uw interieurstijl. Verkrijgbaar bij Vloerenspecialist Tilburg.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23e20e18'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' fill='%23fffdf9' text-anchor='middle'%3EV%3C/text%3E%3C/svg%3E">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://images.unsplash.com">
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@1,500;1,600&family=Work+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
 <link rel="stylesheet" href="/assets/css/tokens.css">
 <link rel="stylesheet" href="/assets/css/base.css">
 <link rel="stylesheet" href="/assets/css/header.css">
@@ -17,7 +19,10 @@
 <link rel="stylesheet" href="/assets/css/review-mode.css">
 <link rel="stylesheet" href="/assets/css/feedback-mode.css">
 <link rel="stylesheet" href="/assets/css/page.css">
+<link rel="stylesheet" href="/assets/css/product.css">
+
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js" defer></script>
+
 <script src="/assets/js/components/mega-icons.js" defer></script>
 <script src="/assets/js/components/header.js" defer></script>
 <script src="/assets/js/components/footer.js" defer></script>
@@ -25,47 +30,130 @@
 <script src="/assets/js/modules/review-mode.js" defer></script>
 <script src="/assets/js/modules/feedback-mode.js" defer></script>
 <script src="/assets/js/modules/nav.js" defer></script>
-<script src="/assets/js/page.js" defer></script>
+<script src="/assets/js/modules/open-status.js" defer></script>
+<script src="/assets/js/modules/product-motion.js" defer></script>
+<script src="/assets/js/modules/depth.js" defer></script>
+<script src="/assets/js/modules/quotes.js" defer></script>
 <script src="/assets/js/modules/intro-loader.js"></script>
 </head>
 <body data-page="sub">
 <a class="skip-link" href="#main">Naar de inhoud</a>
 <div id="site-header"></div>
 <main id="main">
-  <div class="wrap">
-    <nav class="crumb" aria-label="Kruimelpad">
-      <a href="/index.html">Home</a><span class="sep">/</span>
-      <a href="/merken/index.html">Merken</a><span class="sep">/</span>
-      <span aria-current="page">Lifestyle gordijnen</span>
-    </nav>
-    <div class="brand-hero reveal">
-      <div><span class="cat">Raamdecoratie</span><h1>Lifestyle gordijnen</h1></div>
-      <p class="lead">Eigentijdse gordijnstoffen die eenvoudig meebewegen met uw interieurstijl.</p>
+  <section class="pr-hero pr-hero-wide" data-review-id="hero" data-review-label="Hero">
+    <div class="pr-hero-wrap">
+      <nav class="crumb" aria-label="Kruimelpad"><a href="/index.html">Home</a><span class="sep">/</span><a href="/merken/index.html">Merken</a><span class="sep">/</span><span aria-current="page">Lifestyle gordijnen</span></nav>
+      <div class="pr-hero-media">
+        <img src="/assets/img/real/stoffen-stalen-whisper-1800.jpg" srcset="/assets/img/real/stoffen-stalen-whisper-900.jpg 900w, /assets/img/real/stoffen-stalen-whisper-1800.jpg 1800w" sizes="100vw" width="1800" height="1350" alt="Sfeerbeeld bij Lifestyle gordijnen" loading="eager">
+        <div class="pr-hero-title">
+          <p class="eyebrow">Raamdecoratie</p>
+          <h1>Lifestyle gordijnen</h1>
+          <div class="pr-hero-actions">
+            <a class="btn btn-primary" href="/afspraak.html">Plan uw showroombezoek</a>
+            <a class="btn-text" href="/interieur/raamdecoratie.html">Bekijk raamdecoratie <span class="arrow">&rarr;</span></a>
+          </div>
+        </div>
+      </div>
     </div>
-    <div class="reveal" style="max-width:68ch">
-      <p style="color:var(--ink-soft);font-size:16px;line-height:1.75">Lifestyle gordijnen richt zich op actuele kleuren en structuren — van rustige linnen-look stoffen tot stoffen met meer textuur. Het merk wisselt geregeld van collectie, waardoor er altijd actuele stoffen in de showroom hangen.</p>
+    <div class="wrap pr-hero-head">
+      <p class="pr-hero-lead">Eigentijdse gordijnstoffen die eenvoudig meebewegen met uw interieurstijl.</p>
+      <ul class="pr-hero-usps" aria-label="Kenmerken van Lifestyle gordijnen">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg> Actuele kleuren en structuren</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg> Regelmatig wisselende collecties</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg> Van linnen-look tot meer textuur</li>
+      </ul>
     </div>
-    <div class="brand-kenmerken reveal">
-      <div class="item">Actuele kleuren en structuren</div>
-      <div class="item">Regelmatig wisselende collecties</div>
-      <div class="item">Van linnen-look tot meer textuur</div>
-    </div>
-  </div>
-  <section class="page-cta" style="margin-top:64px">
-    <div class="page-cta-media"><img src="/assets/img/real/gordijn-linnen-blauw-tapijt-900.jpg" width="900" height="1350" alt="" loading="lazy"></div>
-    <div class="wrap">
-      <div class="page-cta-inner">
-        <p class="eyebrow" style="color:#fff"><span style="color:var(--accent)">—</span> Zie het verschil</p>
-        <h2>Bekijk Lifestyle gordijnen in de showroom</h2>
-        <p>Onze adviseurs meten gratis bij u thuis in en denken mee over stof en bediening.</p>
-        <div class="hero-cta-row">
-          <a class="btn btn-primary" href="/contact.html">Vraag gratis inmeetadvies</a>
-          <a class="btn-text" href="/interieur/raamdecoratie.html">Bekijk raamdecoratie <span class="arrow">→</span></a>
+  </section>
+
+  <section class="pr-section pr-intro" data-review-id="over" data-review-label="Over Lifestyle gordijnen">
+    <div class="wrap pr-intro-grid">
+      <div class="pr-intro-media">
+        <img class="pr-intro-big" src="/assets/img/real/gordijn-linnen-blauw-tapijt-1800.jpg" srcset="/assets/img/real/gordijn-linnen-blauw-tapijt-900.jpg 900w, /assets/img/real/gordijn-linnen-blauw-tapijt-1800.jpg 1600w" sizes="(max-width: 900px) 75vw, 590px" width="1600" height="2400" alt="Sfeerbeeld bij Lifestyle gordijnen" loading="lazy">
+        <img class="pr-intro-small" src="/assets/img/real/gordijn-velvet-zwart-1800.jpg" srcset="/assets/img/real/gordijn-velvet-zwart-900.jpg 900w, /assets/img/real/gordijn-velvet-zwart-1800.jpg 1600w" sizes="(max-width: 900px) 40vw, 280px" width="1600" height="2400" alt="" loading="lazy">
+      </div>
+      <div class="pr-intro-copy">
+        <h2>Over Lifestyle gordijnen</h2>
+        <p class="eyebrow">Het merk</p>
+        <div class="pr-about-text">
+          <p>Lifestyle gordijnen richt zich op actuele kleuren en structuren — van rustige linnen-look stoffen tot stoffen met meer textuur. Het merk wisselt geregeld van collectie, waardoor er altijd actuele stoffen in de showroom hangen.</p>
+          <p>In onze showroom bekijkt u de stoffen en stalen in het echte daglicht. Wij meten gratis bij u thuis in en ons eigen team hangt alles op maat op.</p>
         </div>
       </div>
     </div>
   </section>
+
+  <section class="pr-section pr-quotes" data-review-id="reviews" data-review-label="Reviews">
+    <div class="wrap">
+      <p class="pr-quotes-score"><span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span> 4,6 uit 5 op Google &middot; <a href="https://share.google/7Lkc1Gba8safAnbRU" target="_blank" rel="noopener">28 reviews</a></p>
+      <div class="q-slider" data-quotes>
+        <div class="q-track">
+          <figure class="q-slide is-on"><blockquote>Echt een mooi bedrijf. Duidelijke offerte, snelle levering, goede communicatie en een mooie pvc-vloer met vloerverwarming. Alles was goed op elkaar afgestemd en het had echt niet beter of sneller gekund. Helemaal top!</blockquote><figcaption><b>Sergio M.</b> <span>&ndash; Google-review</span></figcaption></figure>
+          <figure class="q-slide"><blockquote>Ik ben zeer tevreden over de service en de visgraat vloer die bij mij gelegd is. Echt vakwerk.</blockquote><figcaption><b>Thijs v.d. B.</b> <span>&ndash; Google-review</span></figcaption></figure>
+          <figure class="q-slide"><blockquote>Fijn geholpen, goede uitleg gehad over verschillende opties. Denken met je mee.</blockquote><figcaption><b>Yvonne B.</b> <span>&ndash; Google-review</span></figcaption></figure>
+          <figure class="q-slide"><blockquote>Hier kun je gerust langsgaan! Had redelijke spoed maar was geen probleem en uiteindelijk vakwerk dus een echte aanrader!</blockquote><figcaption><b>Tim K.</b> <span>&ndash; Google-review</span></figcaption></figure>
+          <figure class="q-slide"><blockquote>De vloer ligt er perfect in en de werknemers hadden ook nog nuttige tips. Dus al bij al een aanrader.</blockquote><figcaption><b>Jo P.</b> <span>&ndash; Google-review</span></figcaption></figure>
+        </div>
+        <div class="q-dots" role="tablist" aria-label="Kies een review"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pr-section pr-inspire" data-review-id="inspiratie" data-review-label="Inspiratie">
+    <div class="wrap">
+      <div class="pr-head">
+        <div>
+          <h2>Laat u inspireren</h2>
+          <p class="eyebrow">Binnenkijken</p>
+        </div>
+        <p class="pr-head-text">Een greep uit wat er mogelijk is. In onze showroom ziet u alles op ware grootte, in complete woonopstellingen. <a class="btn-text" href="/inspiratie/projecten.html">Bekijk projecten <span class="arrow">&rarr;</span></a></p>
+      </div>
+      <div class="pr-mosaic">
+        <figure class="is-big"><img src="/assets/img/real/raamdecoratie-vitrage-hal-1800.jpg" srcset="/assets/img/real/raamdecoratie-vitrage-hal-900.jpg 900w, /assets/img/real/raamdecoratie-vitrage-hal-1800.jpg 1200w" sizes="(max-width: 900px) 92vw, 600px" width="1200" height="1600" alt="Sfeerbeeld bij Lifestyle gordijnen" loading="lazy"></figure>
+        <figure><img src="/assets/img/real/raamdecoratie-velours-bruin-1800.jpg" srcset="/assets/img/real/raamdecoratie-velours-bruin-900.jpg 900w, /assets/img/real/raamdecoratie-velours-bruin-1800.jpg 1000w" sizes="(max-width: 900px) 46vw, 400px" width="1000" height="1266" alt="Sfeerbeeld bij Lifestyle gordijnen" loading="lazy"></figure>
+        <figure><img src="/assets/img/real/raamdecoratie-improve-vitrage-1800.jpg" width="800" height="1067" alt="Sfeerbeeld bij Lifestyle gordijnen" loading="lazy"></figure>
+        <figure class="is-wide"><img src="/assets/img/real/gordijn-linnen-stoel-1800.jpg" srcset="/assets/img/real/gordijn-linnen-stoel-900.jpg 900w, /assets/img/real/gordijn-linnen-stoel-1800.jpg 1600w" sizes="(max-width: 900px) 92vw, 820px" width="1600" height="2400" alt="Sfeerbeeld bij Lifestyle gordijnen" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="pr-cta" data-review-id="kom-langs" data-review-label="Kom langs">
+    <div class="wrap pr-cta-grid">
+      <div class="pr-cta-copy">
+        <span class="open-pill" data-open-status></span>
+        <h2>Bekijk Lifestyle gordijnen in onze showroom</h2>
+        <p>Voel de stoffen, bekijk de kleuren in daglicht en laat u adviseren over maat en bediening. Loop gewoon binnen of plan een afspraak.</p>
+        <p class="pr-cta-address">Jules Verneweg 7a, 5015 BD Tilburg &middot; Gratis parkeren</p>
+        <div class="pr-hero-actions">
+          <a class="btn btn-primary" href="/afspraak.html">Plan uw showroombezoek</a>
+          <a class="btn-text" href="https://www.google.com/maps/dir/?api=1&amp;destination=Jules+Verneweg+7a,+5015+BD+Tilburg" target="_blank" rel="noopener">Route plannen <span class="arrow">&rarr;</span></a>
+        </div>
+      </div>
+      <div class="pr-cta-media">
+        <img src="/assets/img/real/gordijn-caramel-tapijt-1800.jpg" srcset="/assets/img/real/gordijn-caramel-tapijt-900.jpg 900w, /assets/img/real/gordijn-caramel-tapijt-1800.jpg 1600w" sizes="(max-width: 900px) 92vw, 640px" width="1600" height="2400" alt="Showroom van Vloerenspecialist Tilburg" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section class="pr-section is-surface" data-review-id="meer-merken" data-review-label="Meer merken">
+    <div class="wrap">
+      <div class="pr-head">
+        <div>
+          <h2>Meer merken in onze showroom</h2>
+          <p class="eyebrow">62+ merken</p>
+        </div>
+        <p class="pr-head-text">Naast Lifestyle gordijnen voeren wij nog veel meer merken. <a class="btn-text" href="/merken/index.html">Bekijk alle merken <span class="arrow">&rarr;</span></a></p>
+      </div>
+      <div class="brand-strip">
+        <a class="brand-pill" href="/merken/multisol.html">Multisol</a>
+        <a class="brand-pill" href="/merken/jab.html">JAB</a>
+        <a class="brand-pill" href="/merken/keje.html">KeJe</a>
+        <a class="brand-pill" href="/merken/mart-visser.html">Mart Visser</a>
+        <a class="brand-pill" href="/merken/eijffinger.html">Eijffinger</a>
+      </div>
+    </div>
+  </section>
 </main>
+
 <div id="site-footer"></div>
 </body>
 </html>
