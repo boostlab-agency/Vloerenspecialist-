@@ -2,13 +2,12 @@
    Video's met data-inview-autoplay spelen vanzelf (zonder geluid) zodra ze
    in beeld komen en pauzeren als je verder scrolt. Browsers staan automatisch
    afspelen alleen zonder geluid toe; met de knoppen zet de bezoeker het geluid aan.
-   Bij "minder beweging" (prefers-reduced-motion) speelt niets vanzelf af.
+   Met de knoppen kan de bezoeker de video altijd pauzeren.
    ========================================================================== */
 (function () {
   "use strict";
   var vids = Array.prototype.slice.call(document.querySelectorAll("video[data-inview-autoplay]"));
   if (!vids.length) return;
-  if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
   vids.forEach(function (v) { v.muted = true; v.setAttribute("muted", ""); v.preload = "metadata"; });
   if (!("IntersectionObserver" in window)) {
     vids.forEach(function (v) { var p = v.play(); if (p && p.catch) p.catch(function () {}); });
