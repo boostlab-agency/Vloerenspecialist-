@@ -464,7 +464,7 @@ $info
   <section class="pr-section pr-film" data-review-id="film" data-review-label="Film">
     <div class="wrap pr-film-grid">
       <div class="pr-film-media">
-        <video controls preload="none" playsinline poster="$($d.film.poster)" width="1920" height="1080">
+        <video controls muted loop playsinline preload="metadata" data-inview-autoplay poster="$($d.film.poster)" width="1920" height="1080">
           <source src="$($d.film.src)" type="video/mp4">
         </video>
       </div>
@@ -590,6 +590,7 @@ $rows
 <script src="/assets/js/modules/product-motion.js" defer></script>
 <script src="/assets/js/modules/depth.js" defer></script>
 <script src="/assets/js/modules/quotes.js" defer></script>
+<script src="/assets/js/modules/video-inview.js" defer></script>
 <script src="/assets/js/modules/intro-loader.js"></script>
 </head>
 <body data-page="sub">
