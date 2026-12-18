@@ -464,7 +464,7 @@ $info
   <section class="pr-section pr-film" data-review-id="film" data-review-label="Film">
     <div class="wrap pr-film-grid">
       <div class="pr-film-media">
-        <video class="vs-loop" autoplay muted loop playsinline preload="metadata" poster="$($d.film.poster)" width="1280" height="720" aria-hidden="true">
+        <video controls preload="none" playsinline poster="$($d.film.poster)" width="1920" height="1080">
           <source src="$($d.film.src)" type="video/mp4">
         </video>
       </div>
