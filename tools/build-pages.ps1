@@ -480,8 +480,11 @@ $info
   }
 
   # ---- 9 - Merken (optioneel) ----
+  # Per merk een rij (naam, ondertitel, tekst, knop). Foto alleen met "img" in de
+  # JSON, en alleen een foto waarvan vaststaat dat hij van dat merk is; anders een naamtegel.
   $brands = ""
-  if ($d.brands -and $d.brands.items.Count -gt 0) {
+  if ($d.brands -and $d.brands.items.Count -gt 0 -and -not $d.brands.items[0].text) {
+    # Oude weergave: alleen merknamen als knoppen (interieur, behang, raamdecoratie)
     $pills = ($d.brands.items | ForEach-Object { "<a class=""pr-brand"" href=""$($_.href)"">$($_.label)</a>" }) -join "`n        "
     $brands = @"
 
@@ -497,6 +500,44 @@ $info
       </div>
       <div class="pr-brands">
         $pills
+      </div>
+    </div>
+  </section>
+"@
+  } elseif ($d.brands -and $d.brands.items.Count -gt 0) {
+    $rows = ($d.brands.items | ForEach-Object {
+      $slugHref = $_.href
+      if ($_.img) {
+        $media = "<div class=""pr-brandrow-media""><img src=""$($_.img)"" alt=""Vloer van $($_.label)"" loading=""lazy""></div>"
+      } else {
+        $media = "<div class=""pr-brandrow-media pr-brandrow-tile"" aria-hidden=""true""><span>$($_.label)</span></div>"
+      }
+      @"
+        <article class="pr-brandrow">
+          $media
+          <div class="pr-brandrow-copy">
+            <h3>$($_.label)</h3>
+            <p class="eyebrow">$($d.brands.sub)</p>
+            <p>$($_.text)</p>
+            <a class="btn btn-outline" href="$slugHref">Lees en bekijk meer over $($_.label)</a>
+          </div>
+        </article>
+"@
+    }) -join "`n"
+    $brands = @"
+
+  <!-- 9 - Merken -->
+  <section class="pr-section" data-review-id="merken" data-review-label="Merken">
+    <div class="wrap">
+      <div class="pr-head">
+        <div>
+          <h2>$($d.brands.h2)</h2>
+          <p class="eyebrow">Merken</p>
+        </div>
+        <p class="pr-head-text">$($d.brands.text) <a class="btn-text" href="/merken/index.html">Alle merken <span class="arrow">&rarr;</span></a></p>
+      </div>
+      <div class="pr-brandrows">
+$rows
       </div>
     </div>
   </section>

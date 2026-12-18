@@ -68,12 +68,14 @@
     ]
   },
   "brands": {
-    "h2": "Tapijtmerken in onze showroom",
-    "text": "Kwalitatief tapijt van merken die we al jaren vertrouwen.",
+    "h2": "Onze tapijtmerken",
+    "sub": "Tapijt",
+    "text": "Deze merken vindt u bij ons in de showroom. Lees per merk waar het om bekendstaat, of kom de collecties in het echt vergelijken.",
     "items": [
-      { "label": "Gelasta", "href": "/merken/gelasta.html" },
-      { "label": "Ambiant", "href": "/merken/ambiant.html" },
-      { "label": "Alle merken", "href": "/merken/index.html" }
+      {"label": "Ambiant", "href": "/merken/ambiant.html", "text": "Ambiant werd in 1996 opgezet door vloerengroothandel Cotap uit Genemuiden en begon met kamerbreed tapijt. Inmiddels omvat de collectie ook laminaat, vinyl, PVC, traprenovatie en vloerkleden, en wordt ze elk jaar afgestemd op de nieuwste woontrends. Bekend is ook de lijn vtwonen by Ambiant."},
+      {"label": "Gelasta", "href": "/merken/gelasta.html", "text": "Gelasta werd in 1975 opgericht door de broers Henk en Jan Last in Genemuiden, de tapijtstad van Nederland. Het begon met tapijt; inmiddels voert het merk ook tapijttegels, vinyl, laminaat en PVC. De eigen PVC-lijn staat bekend om een goede prijs-kwaliteitverhouding."},
+      {"label": "Belakos", "href": "/merken/belakos.html", "text": "Belakos werd in 1960 opgericht in Genemuiden, de tapijtstad van Nederland, en wordt inmiddels geleid door de derde generatie. Wat begon met tapijt, groeide uit tot een brede PVC-collectie: van rustiek eiken en visgraat XL tot Hongaarse punt en tegels in betonlook, met een voelbare structuur die het dessin volgt.", "img": "/assets/img/real/vloerbedekking-belakos-home-envy-1800.jpg"},
+      {"label": "JAB", "href": "/merken/jab.html", "text": "JAB Anstoetz is een Duits stoffenhuis met een grote collectie gordijn-, vitrage- en meubelstoffen. Wij maken van deze stoffen gordijnen op maat, van stevig linnen tot luchtige vitrage. Daarnaast voert JAB tapijt, zodat vloer en raam mooi op elkaar aansluiten. Bekijk de stalen in onze showroom."}
     ]
   },
   "cta": {

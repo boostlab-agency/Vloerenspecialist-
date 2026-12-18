@@ -72,12 +72,16 @@
     ]
   },
   "brands": {
-    "h2": "Laminaatmerken in onze showroom",
-    "text": "Laminaat van merken die bekendstaan om kwaliteit, stevige kliksystemen en realistische houtstructuren.",
+    "h2": "Onze laminaatmerken",
+    "sub": "Laminaat",
+    "text": "Deze merken vindt u bij ons in de showroom. Lees per merk waar het om bekendstaat, of kom de collecties in het echt vergelijken.",
     "items": [
-      { "label": "Meister", "href": "/merken/meister.html" },
-      { "label": "Ambiant", "href": "/merken/ambiant.html" },
-      { "label": "Alle merken", "href": "/merken/index.html" }
+      {"label": "Meister", "href": "/merken/meister.html", "text": "Achter Meister staat het Duitse MeisterWerke Schulte, een van de grote Europese producenten van parket, laminaat, designvloeren en panelen. Meister-vloeren zijn alleen via de vakhandel verkrijgbaar en staan bekend om hun nauwkeurige kliksystemen. De vloeren dragen het Duitse milieukeurmerk Blauer Engel."},
+      {"label": "Floor Life", "href": "/merken/floor-life.html", "text": "Floor Life stelt zijn collecties samen met stylisten, zodat ze aansluiten bij de woontrends van nu: van strak en modern tot warm en landelijk. U kiest uit PVC als plak- of klikvloer, laminaat en parket, in planken, visgraat en Hongaarse punt. De PVC-vloeren zijn ftalaatvrij."},
+      {"label": "Ambiant", "href": "/merken/ambiant.html", "text": "Ambiant werd in 1996 opgezet door vloerengroothandel Cotap uit Genemuiden en begon met kamerbreed tapijt. Inmiddels omvat de collectie ook laminaat, vinyl, PVC, traprenovatie en vloerkleden, en wordt ze elk jaar afgestemd op de nieuwste woontrends. Bekend is ook de lijn vtwonen by Ambiant."},
+      {"label": "Beautifloor", "href": "/merken/beautifloor.html", "text": "Beautifloor heeft een uitgebreide collectie PVC-vloeren en laminaat. De PVC-vloeren voelen warm aan, dempen geluid en zijn geschikt voor vloerverwarming. Ook de laminaatvloeren kunnen op vloerverwarming en vloerkoeling worden gelegd."},
+      {"label": "Gelasta", "href": "/merken/gelasta.html", "text": "Gelasta werd in 1975 opgericht door de broers Henk en Jan Last in Genemuiden, de tapijtstad van Nederland. Het begon met tapijt; inmiddels voert het merk ook tapijttegels, vinyl, laminaat en PVC. De eigen PVC-lijn staat bekend om een goede prijs-kwaliteitverhouding."},
+      {"label": "Tarkett", "href": "/merken/tarkett.html", "text": "Tarkett is een van de grote internationale vloerenproducenten, met vinyl, laminaat en tapijt voor woning en project. Bekend zijn onder meer de iD-collecties met realistische hout- en steendecors, ook in visgraat."}
     ]
   },
   "cta": {

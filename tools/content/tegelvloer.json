@@ -71,11 +71,11 @@
     ]
   },
   "brands": {
-    "h2": "Tegelmerken in onze showroom",
-    "text": "Keramische tegels met karakter, voor vloer en wand.",
+    "h2": "Ons tegelmerk",
+    "sub": "Tegels",
+    "text": "Deze merken vindt u bij ons in de showroom. Lees per merk waar het om bekendstaat, of kom de collecties in het echt vergelijken.",
     "items": [
-      { "label": "Cerdomus", "href": "/merken/cerdomus.html" },
-      { "label": "Alle merken", "href": "/merken/index.html" }
+      {"label": "Cerdomus", "href": "/merken/cerdomus.html", "text": "Cerdomus werd in 1969 opgericht in het hart van de Italiaanse tegelindustrie en werkt nauw samen met designers en architecten. De keramische tegels zijn slijt-, kras- en kleurvast en zijn verkrijgbaar in veel formaten, van robuuste betonlook tot hardsteen- en houtlook."}
     ]
   },
   "cta": {
